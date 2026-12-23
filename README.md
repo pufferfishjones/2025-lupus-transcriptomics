@@ -1,3 +1,5 @@
+Created June-August 2025 under the mentorship of Emma Mask and Dr. Laurence Morel at UT Health San Antonio
+
 Introduction
 
 Different metabolic requirements between autoreactive and non-autoreactive B cells are potential targets of therapeutics to selectively inhibit autoantibody (autoAb) production in systemic lupus erythematosus. Pharmacological inhibition of glycolysis blocks autoAb production in lupus mouse models, but not that of immunization-induced Ab. The goal of this study was to elucidate the mechanisms behind the glycolysis requirements of lupus antigen (Ag) specific B cells.
